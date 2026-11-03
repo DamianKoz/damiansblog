@@ -66,7 +66,7 @@ hugo --cleanDestinationDir
 
 ### Aus Obsidian/Neovim publizieren
 
-`blog-publish` (aus dem Dotfiles-Repo, `shared/bin/`) kopiert eine Vault-Notiz bereinigt nach `content/posts|notes/<slug>.md`: `[[Links]]` → Text, `![[Bilder]]` → `static/images/`, `%%Kommentare%%`, Titel-H1 und ein abschließender `# Notes`-Abschnitt fliegen raus. Frontmatter in der Notiz: `title`, `summary` (Pflicht), optional `slug`, `date`, `categories`, `section`.
+`blog-publish` (aus dem Dotfiles-Repo, `shared/bin/`) kopiert eine Vault-Notiz bereinigt nach `content/posts|notes/<slug>.md`: `[[Links]]` → Text, `![[Bilder]]` → `static/images/`, `%%Kommentare%%` und eine Titel-H1 fliegen raus, sonst bleibt der ganze Text erhalten. Frontmatter in der Notiz: `title`, `summary` (Pflicht), optional `slug`, `date`, `categories`, `section`.
 
 - Neovim `<leader>bv` / `blog-publish preview <note>` → lokale Vorschau auf Port 1313
 - Neovim `<leader>bp` / `blog-publish publish <note>` → `draft: false`, Build-Check, Commit + Push → Netlify deployt
