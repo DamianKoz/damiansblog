@@ -55,16 +55,23 @@ slug: "my-post-title"
 ## Build & deploy
 
 ```bash
-# Lokaler Dev-Server
-hugo server
+# Lokaler Dev-Server (inkl. Drafts)
+hugo server -D
 
-# Production build
+# Production build lokal testen
 hugo --cleanDestinationDir
-
-# Danach: public/ deployen
 ```
 
-`public/` ist in `.gitignore` — nicht committen, nur deployen.
+**Deploy:** Netlify ist mit dem GitHub-Repo verbunden und baut bei jedem Push auf `main` (Build-Settings im Netlify-Dashboard, keine `netlify.toml`). `public/` ist in `.gitignore` — nicht committen.
+
+### Aus Obsidian/Neovim publizieren
+
+`blog-publish` (aus dem Dotfiles-Repo, `shared/bin/`) kopiert eine Vault-Notiz bereinigt nach `content/posts|notes/<slug>.md`: `[[Links]]` → Text, `![[Bilder]]` → `static/images/`, `%%Kommentare%%`, Titel-H1 und ein abschließender `# Notes`-Abschnitt fliegen raus. Frontmatter in der Notiz: `title`, `summary` (Pflicht), optional `slug`, `date`, `categories`, `section`.
+
+- Neovim `<leader>bv` / `blog-publish preview <note>` → lokale Vorschau auf Port 1313
+- Neovim `<leader>bp` / `blog-publish publish <note>` → `draft: false`, Build-Check, Commit + Push → Netlify deployt
+
+`cleanup.py` ist der alte Vorgänger davon.
 
 ---
 
