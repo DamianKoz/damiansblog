@@ -6,10 +6,11 @@ summary: "A short list of lessons I have learned"
 slug: "things-i-learned"
 ---
 # Productivity
-- AI makes customization cheap. So pick a system you can change, instead of fighting one you can't.
-	- Windows 11 took almost five years to let you move the taskbar. Some shortcuts still can't be remapped. No AI can fix what the system locks.
-	- On Omarchy (Linux), almost everything is a text file. I tell an agent what I want, and it changes my shortcuts, windows or status bar.
-	- Describe a workflow once, then start it with one sentence. I published this note by telling an agent "publish my blog".
+- AI makes customization cheap. Even a few seconds saved each time add up fast.
+	- I pick tools I can adapt to how I work. Vim for editing, Omarchy for my desktop.
+	- If a tool won't let you change what matters, switch. It took Microsoft nearly five years to let Windows 11 testers move the taskbar.
+	- On Omarchy (Linux), I describe what I want. My AI agent installs it, sets it up and fixes it when it breaks.
+	- I use agents as shortcuts. I explain the steps once. I published this note with three words — “publish my blog.”
 - Start using Agent orchestration. Master the new workflow. 
 - Only improve systems in bursts. Maybe I am the only one, but I can spend several days improving a system, while most of the benefit can be reaped in the first 20% of the work. The 80/20 rule is totally overused, but often a good thinking model. 
 - Use shortcuts: Keyboard shortcuts, shortcuts in a terminal to start a workflow, text expansion for recurring text, etc.
