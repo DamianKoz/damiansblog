@@ -6,10 +6,11 @@ summary: "A short list of lessons I have learned"
 slug: "things-i-learned"
 ---
 # Productivity
-- AI makes customization cheap. 
-	- Prioritize adaptable Systems. If you can adjust something to your workflow and you save seconds/minutes on every run, that adds up quickly. Examples: Vim, Omarchy
-	- Use AI for automation and adjusting systems to your preferences, if the system allows that. If the current system doesn't allow it, it is often advisable to switch to a better system, like a new Operating System (ie. Omarchy)
-	- Use agents as shortcuts. Complex workflows can be described once, and just started with "Do x"
+- AI makes customization cheap. So pick a system you can change, instead of fighting one you can't.
+	- Windows 11 took almost five years to let you move the taskbar. Many keys can't be remapped. No AI can fix what the system locks.
+	- On Omarchy (Linux), almost everything is a text file. I tell an agent what I want, and it changes my shortcuts, windows or status bar.
+	- Describe a workflow once, then start it with one sentence. I published this note by telling an agent "publish my blog".
+- Start using Agent orchestration. Master the new workflow. 
 - Only improve systems in bursts. Maybe I am the only one, but I can spend several days improving a system, while most of the benefit can be reaped in the first 20% of the work. The 80/20 rule is totally over used, but often a good thinking model. 
 - Use short cuts: Keyboard shortcuts, shortcuts in a terminal to start a workflow, text expansion for recurring text, etc.
 - Prioritize simple interfaces. Remove everything unnecessary. Use vim zen mode, use fullscreen in omarchy, use the zen browser where you don't see other tabs. This helps extremly with focus. 
