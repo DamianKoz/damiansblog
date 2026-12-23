@@ -55,12 +55,19 @@ slug: "my-post-title"
 ## Build & deploy
 
 ```bash
-# Lokaler Dev-Server (inkl. Drafts)
-hugo server -D
-
-# Production build lokal testen
-hugo --cleanDestinationDir
+make           # Kurzhilfe
+make preview   # Mit Entwürfen, Adresse im Terminal (Strg+C zum Beenden)
+make build     # Produktionsversion lokal in public/ bauen
+make publish   # Bauen, committen und auf main pushen
 ```
+
+`make publish` übernimmt alle neuen und geänderten Markdown-Seiten aus Hugos
+`list published` und alle neuen und geänderten Dateien in `static/images/`.
+Entwürfe bleiben lokal, ihre Bilder werden aber mit hochgeladen. Für einen
+neuen Beitrag vorher `draft: false` setzen. Löschungen bleiben außen vor.
+Bereits vorgemerkte Änderungen stoppen den Vorgang. Der Push umfasst auch
+vorhandene lokale Commits, sodass nach einem Netzwerkfehler ein erneutes
+`make publish` genügt. Benötigt Make, Bash, Hugo, Git und Python 3.
 
 **Deploy:** Netlify ist mit dem GitHub-Repo verbunden und baut bei jedem Push auf `main` (Build-Settings im Netlify-Dashboard, keine `netlify.toml`). `public/` ist in `.gitignore` — nicht committen.
 
