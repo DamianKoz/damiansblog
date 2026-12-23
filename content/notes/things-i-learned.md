@@ -7,20 +7,19 @@ slug: "things-i-learned"
 ---
 # Productivity
 - The cost of exploring an idea has collapsed. Act accordingly.
-	- Why spend hours deciding which experiment to run if you can run all three overnight? [Andrej Karpathy’s autoresearch](https://github.com/karpathy/autoresearch) lets an agent test one idea after another in five-minute training runs.
-	- Software can be disposable. Build an interactive website to explore a single dataset. Throw it away tomorrow.
-	- Turn explanations into simulations. Ask AI to simulate two identical double pendulums side by side. Nudge one and watch how far their paths diverge.
+	- Why spend hours deciding which experiment to run if you can run all three overnight? 
+	- Software has become disposable. Build an interactive website just to explore a single dataset or idea. Throw it away tomorrow.
+	- Turn explanations into simulations. Ask AI to simulate whatever process you are trying to understand. 
 	- Get comfortable throwing work away. I can have AI mock up several designs just to find out what I don’t want.
-- Automate the evaluation. A good test lets an agent keep improving its work while I sleep. When [16 agents built a C compiler](https://www.anthropic.com/research/building-c-compiler), they could check their results against an existing compiler.
-- Before I trust a result, I want to know what it takes to break it. In [one study](https://moraljudgments.org/docs/Silberzahn_Uhlmann_Martin_et_al_in_press_Many_Analysts.pdf), 29 teams analyzed the same data to answer the same question. Twenty found a statistically significant link between a player’s skin tone and the odds of getting a red card, while nine didn’t.
 - AI makes customization cheap. Even a few seconds saved each time add up fast.
 	- I pick tools I can adapt to how I work. Vim for editing, Omarchy for my desktop.
 	- If a tool won't let you change what matters, switch. It took Microsoft nearly five years to let Windows 11 testers move the taskbar.
-	- On Omarchy (Linux), I describe what I want. My AI agent installs it, sets it up and fixes it when it breaks.
+	- On Omarchy (Linux) I can change everything, just by describing what I want. An agent installs it, sets it up and fixes it when it breaks.
 	- I use agents as shortcuts. I explain the steps once. I published this note with three words — “publish my blog.”
+- Learn agent orchestration. This is how work will be done in the future. 
 - Stop treating work as a queue. While I write, one agent can check my sources and another can challenge my argument.
+- Automate the evaluation. A good test lets an agent keep improving its work while I am away. 
 - Give your computer something to do before you leave it. Start the experiment before lunch.
-- Feeling productive is a terrible measure of productivity. In [a 2025 METR study](https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/), experienced developers thought AI had made them 20% faster. Their tasks took 19% longer.
 - Only improve systems in bursts. Maybe I am the only one, but I can spend several days improving a system, while most of the benefit can be reaped in the first 20% of the work. The 80/20 rule is totally overused, but often a good thinking model. 
 - Use shortcuts: Keyboard shortcuts, shortcuts in a terminal to start a workflow, text expansion for recurring text, etc.
 - Prioritize simple interfaces. Remove everything unnecessary. Use vim zen mode, use fullscreen in omarchy, use the zen browser where you don't see other tabs. This helps extremely with focus. 
