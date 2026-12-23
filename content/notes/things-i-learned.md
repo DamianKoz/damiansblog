@@ -7,8 +7,8 @@ slug: "things-i-learned"
 ---
 # Productivity
 - The cost of exploring an idea has collapsed. Act accordingly.
-	- Why spend hours deciding which experiment to run if you can run all three overnight? 
-	- Software has become disposable. Build an interactive website just to explore a single dataset or idea. Throw it away tomorrow.
+	- Don't spend hours deciding which experiment to run if you can run all three overnight. 
+	- Software has become disposable. Build an interactive website just to explore a single dataset or idea. Throw it away afterwards.
 	- Turn explanations into simulations. Ask AI to simulate whatever process you are trying to understand. 
 	- Get comfortable throwing work away. I can have AI mock up several designs just to find out what I don’t want.
 - AI makes customization cheap. Even a few seconds saved each time add up fast.
